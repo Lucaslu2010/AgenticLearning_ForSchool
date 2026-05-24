@@ -1,0 +1,319 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+    "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/SwiftAnna_AnnaSwift.bundle/icon.icns" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/Resources/icon.icns"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/SwiftAnna_AnnaSwift.bundle/icon.icns"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.AnnaSwift-arm64-apple-macosx26.0-release.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/sources",
+      "importPath" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/AnnaSwiftApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeProcess.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<AnnaSwift-arm64-apple-macosx26.0-release.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "AnnaSwift",
+      "moduleOutputPath" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/Modules/AnnaSwift.swiftmodule",
+      "objects" : [
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwiftApp.swift.o",
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeClient.swift.o",
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeProcess.swift.o",
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "8",
+        "-serialize-diagnostics",
+        "-O",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "AnnaSwift_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "swiftanna"
+      ],
+      "outputFileMapPath" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwiftApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeProcess.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/Modules/AnnaSwift.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/AnnaSwiftApp.swift",
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeClient.swift",
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeProcess.swift",
+        "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "AnnaSwift" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "AnnaSwift",
+      "-package-name",
+      "swiftanna",
+      "-c",
+      "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/AnnaSwiftApp.swift",
+      "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeClient.swift",
+      "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeProcess.swift",
+      "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "8",
+      "-serialize-diagnostics",
+      "-O",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "AnnaSwift_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "swiftanna",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "AnnaSwift" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/AnnaSwiftApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeProcess.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/sources"
+    },
+    "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwiftApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeProcess.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/resource_bundle_accessor.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.product/Objects.LinkFileList"
+    },
+    "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

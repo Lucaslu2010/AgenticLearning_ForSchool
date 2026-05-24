@@ -1,0 +1,31 @@
+{
+  "": {
+    "dependencies": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwift.d",
+    "object": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwift.o",
+    "swift-dependencies": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/master.swiftdeps"
+  },
+  "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/AnnaSwiftApp.swift": {
+    "object": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwiftApp.swift.o",
+    "swiftmodule": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwiftApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwiftApp.swiftdeps",
+    "diagnostics": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/AnnaSwiftApp.dia"
+  },
+  "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeClient.swift": {
+    "object": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeClient.swift.o",
+    "swiftmodule": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeClient~partial.swiftmodule",
+    "swift-dependencies": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeClient.swiftdeps",
+    "diagnostics": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeClient.dia"
+  },
+  "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/Sources/AnnaSwift/BridgeProcess.swift": {
+    "object": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeProcess.swift.o",
+    "swiftmodule": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeProcess~partial.swiftmodule",
+    "swift-dependencies": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeProcess.swiftdeps",
+    "diagnostics": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/BridgeProcess.dia"
+  },
+  "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/DerivedSources/resource_bundle_accessor.swift": {
+    "object": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/lucaslu/PycharmProjects/HermesGirl_CLI/SwiftAnna/.build/arm64-apple-macosx/release/AnnaSwift.build/resource_bundle_accessor.dia"
+  }
+}
